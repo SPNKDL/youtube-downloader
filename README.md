@@ -124,15 +124,15 @@ Choose MP3 from 64 to 320 kbps or an available original audio format. The list s
 
 The same SPNKDL website also includes browser-based downloaders for public links from:
 
-- <img src="assets/platforms/tiktok.svg" alt="TikTok logo" width="18" /> [TikTok](https://spnkdl.qd.je/tiktok-downloader/): videos, photo carousels, and available audio options.
-- <img src="assets/platforms/instagram.svg" alt="Instagram logo" width="18" /> [Instagram](https://spnkdl.qd.je/instagram-downloader/): Reels, videos, photos, and carousel posts.
-- [Facebook](https://spnkdl.qd.je/facebook-downloader/): Facebook Reels and videos.
-- [X / Twitter](https://spnkdl.qd.je/twitter-downloader/): photos and videos.
-- [Twitch](https://spnkdl.qd.je/twitch-downloader/): public Twitch clips.
-- [Pinterest](https://spnkdl.qd.je/pinterest-downloader/): photos and video pins.
-- <img src="assets/platforms/soundcloud.svg" alt="SoundCloud logo" width="18" /> [SoundCloud](https://spnkdl.qd.je/soundcloud-downloader/): public tracks and audio.
-- [Vimeo](https://spnkdl.qd.je/vimeo-downloader/): public Vimeo videos.
-- [Dailymotion](https://spnkdl.qd.je/dailymotion-downloader/): public Dailymotion videos.
+- <img src="assets/platforms/tiktok.svg" alt="TikTok logo" width="18" /> [TikTok Downloader](https://spnkdl.qd.je/tiktok-downloader/): videos, photo carousels, and available audio options.
+- <img src="assets/platforms/instagram.svg" alt="Instagram logo" width="18" /> [Instagram Downloader](https://spnkdl.qd.je/instagram-downloader/): Reels, videos, photos, and carousel posts.
+- <img src="assets/platforms/facebook.svg" alt="Facebook logo" width="18" /> [Facebook Downloader](https://spnkdl.qd.je/facebook-downloader/): Facebook Reels and videos.
+- <img src="assets/platforms/x.svg" alt="X / Twitter logo" width="18" /> [X / Twitter Downloader](https://spnkdl.qd.je/twitter-downloader/): photos and videos.
+- <img src="assets/platforms/twitch.svg" alt="Twitch logo" width="18" /> [Twitch Downloader](https://spnkdl.qd.je/twitch-downloader/): public Twitch clips.
+- <img src="assets/platforms/pinterest.svg" alt="Pinterest logo" width="18" /> [Pinterest Downloader](https://spnkdl.qd.je/pinterest-downloader/): photos and video pins.
+- <img src="assets/platforms/soundcloud.svg" alt="SoundCloud logo" width="18" /> [SoundCloud Downloader](https://spnkdl.qd.je/soundcloud-downloader/): public tracks and audio.
+- <img src="assets/platforms/vimeo.svg" alt="Vimeo logo" width="18" /> [Vimeo Downloader](https://spnkdl.qd.je/vimeo-downloader/): public Vimeo videos.
+- <img src="assets/platforms/dailymotion.svg" alt="Dailymotion logo" width="18" /> [Dailymotion Downloader](https://spnkdl.qd.je/dailymotion-downloader/): public Dailymotion videos.
 
 Each tool lets you paste a public link, inspect the available quality options, and download without installing an app.
 
