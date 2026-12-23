@@ -46,7 +46,7 @@ These screenshots show the live SPNKDL YouTube downloader on desktop and mobile,
 <table>
   <tr>
     <td width="70%"><img src="screenshots/youtube-desktop.png" alt="SPNKDL YouTube downloader homepage on desktop" width="100%" /></td>
-    <td width="30%"><img src="screenshots/youtube-mobile.png" alt="SPNKDL YouTube downloader homepage on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/youtube-mobile-iphone-18-pro-max.png" alt="SPNKDL YouTube downloader homepage on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Desktop homepage</td>
@@ -59,7 +59,7 @@ These screenshots show the live SPNKDL YouTube downloader on desktop and mobile,
 <table>
   <tr>
     <td width="70%"><img src="screenshots/youtube-search.png" alt="Searching YouTube inside SPNKDL on desktop" width="100%" /></td>
-    <td width="30%"><img src="screenshots/youtube-mobile-search.png" alt="Searching YouTube inside SPNKDL on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/youtube-mobile-search-iphone-18-pro-max.png" alt="Searching YouTube inside SPNKDL on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">YouTube search results on desktop</td>
@@ -72,7 +72,7 @@ These screenshots show the live SPNKDL YouTube downloader on desktop and mobile,
 <table>
   <tr>
     <td width="70%"><img src="screenshots/youtube-qualities.png" alt="Real YouTube video qualities from 144p up to 4320p with file sizes" width="100%" /></td>
-    <td width="30%"><img src="screenshots/youtube-mobile-qualities.png" alt="YouTube download qualities on mobile" width="100%" /></td>
+    <td width="30%"><img src="screenshots/youtube-mobile-qualities-iphone-18-pro-max.png" alt="YouTube download qualities on mobile" width="100%" /></td>
   </tr>
   <tr>
     <td align="center">Real video qualities with file sizes on desktop</td>
