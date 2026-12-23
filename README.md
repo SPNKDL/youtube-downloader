@@ -40,7 +40,7 @@ I originally created SPNKDL for personal use, and I decided to share it publicly
 
 ## Screenshots
 
-These screenshots show the live SPNKDL YouTube downloader on desktop and mobile, including search, real quality lists, and audio options. Mobile screenshots use an iPhone 18 Pro Max screen size.
+These screenshots show the live SPNKDL YouTube downloader on desktop and mobile, including search, real quality lists, and audio options.
 
 ### Desktop and mobile homepage
 
