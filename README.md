@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://spnkdl.qd.je/youtube-downloader/"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
+  <a href="https://spnkdl.qd.je/youtube-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
 </p>
 
 <h1 align="center">SPNKDL - YouTube to MP3 &amp; MP4 Downloader</h1>
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://spnkdl.qd.je/youtube-downloader/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fspnkdl.qd.je%2Fyoutube-downloader%2F&amp;style=for-the-badge&amp;label=website&amp;up_message=online&amp;down_message=offline&amp;up_color=2ea44f" alt="SPNKDL YouTube downloader website status" /></a>
+  <a href="https://spnkdl.qd.je/youtube-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader"><img src="https://img.shields.io/website?url=https%3A%2F%2Fspnkdl.qd.je%2Fyoutube-downloader%2F&amp;style=for-the-badge&amp;label=website&amp;up_message=online&amp;down_message=offline&amp;up_color=2ea44f" alt="SPNKDL YouTube downloader website status" /></a>
   <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
   <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko--fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
 </p>
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <a href="https://spnkdl.qd.je/youtube-downloader/"><strong>Try the SPNKDL YouTube Downloader</strong></a> | <a href="https://spnkdl.qd.je/">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/#downloaders">All Downloaders</a>
+  <a href="https://spnkdl.qd.je/youtube-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader"><strong>Try the SPNKDL YouTube Downloader</strong></a> | <a href="https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader#downloaders">All Downloaders</a>
 </p>
 
 ## About SPNKDL
@@ -44,7 +44,7 @@ SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with n
 
 I originally created SPNKDL for personal use, and I decided to share it publicly in case it helps you too. I built it specifically as a web-based, online tool for people who do not want to install software or run a GitHub repository on their computer, or who do not have a computer and want to use a website directly on their phone or tablet. It is made for people on the go who want to download what they need without ads, installations, or extra software. SPNKDL is free to use and public for everyone. I hope it helps you.
 
-If SPNKDL has helped you, please consider supporting us on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/). Donations are optional and never required. They help cover the server, database, bandwidth, and infrastructure costs that keep SPNKDL online and running. Every contribution helps keep the site free, ad-free, and accessible for everyone, and everyone gets the same access whether they donate or not. Together, we can keep these tools free for everyone. Thank you for using SPNKDL. 🫶
+If SPNKDL has helped you, please consider supporting us on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader). Donations are optional and never required. They help cover the server, database, bandwidth, and infrastructure costs that keep SPNKDL online and running. Every contribution helps keep the site free, ad-free, and accessible for everyone, and everyone gets the same access whether they donate or not. Together, we can keep these tools free for everyone. Thank you for using SPNKDL. 🫶
 
 ## Screenshots
 
@@ -113,7 +113,7 @@ Choose MP3 from 64 to 320 kbps or an available original audio format. The list s
 
 ## How to use the YouTube downloader
 
-1. Open [https://spnkdl.qd.je/youtube-downloader/](https://spnkdl.qd.je/youtube-downloader/).
+1. Open [https://spnkdl.qd.je/youtube-downloader/](https://spnkdl.qd.je/youtube-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader).
 2. Type a song or video name into the search box, or paste a public YouTube or Shorts link. The search results appear right under the input.
 3. Select a search result with **Use**, or press **Check link** after pasting a URL.
 4. Review the real formats shown under **Download options**. The list only includes qualities that actually exist for that video, including up to 4K or 8K when available.
@@ -124,15 +124,15 @@ Choose MP3 from 64 to 320 kbps or an available original audio format. The list s
 
 The same SPNKDL website also includes browser-based downloaders for public links from:
 
-- <img src="assets/platforms/tiktok.svg" alt="TikTok logo" width="18" /> [TikTok Downloader](https://spnkdl.qd.je/tiktok-downloader/): videos, photo carousels, and available audio options.
-- <img src="assets/platforms/instagram.svg" alt="Instagram logo" width="18" /> [Instagram Downloader](https://spnkdl.qd.je/instagram-downloader/): Reels, videos, photos, and carousel posts.
-- <img src="assets/platforms/facebook.svg" alt="Facebook logo" width="18" /> [Facebook Downloader](https://spnkdl.qd.je/facebook-downloader/): Facebook Reels and videos.
-- <img src="assets/platforms/x.svg" alt="X / Twitter logo" width="18" /> [X / Twitter Downloader](https://spnkdl.qd.je/twitter-downloader/): photos and videos.
-- <img src="assets/platforms/twitch.svg" alt="Twitch logo" width="18" /> [Twitch Downloader](https://spnkdl.qd.je/twitch-downloader/): public Twitch clips.
-- <img src="assets/platforms/pinterest.svg" alt="Pinterest logo" width="18" /> [Pinterest Downloader](https://spnkdl.qd.je/pinterest-downloader/): photos and video pins.
-- <img src="assets/platforms/soundcloud.svg" alt="SoundCloud logo" width="18" /> [SoundCloud Downloader](https://spnkdl.qd.je/soundcloud-downloader/): public tracks and audio.
-- <img src="assets/platforms/vimeo.svg" alt="Vimeo logo" width="18" /> [Vimeo Downloader](https://spnkdl.qd.je/vimeo-downloader/): public Vimeo videos.
-- <img src="assets/platforms/dailymotion.svg" alt="Dailymotion logo" width="18" /> [Dailymotion Downloader](https://spnkdl.qd.je/dailymotion-downloader/): public Dailymotion videos.
+- <img src="assets/platforms/tiktok.svg" alt="TikTok logo" width="18" /> [TikTok Downloader](https://spnkdl.qd.je/tiktok-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): videos, photo carousels, and available audio options.
+- <img src="assets/platforms/instagram.svg" alt="Instagram logo" width="18" /> [Instagram Downloader](https://spnkdl.qd.je/instagram-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): Reels, videos, photos, and carousel posts.
+- <img src="assets/platforms/facebook.svg" alt="Facebook logo" width="18" /> [Facebook Downloader](https://spnkdl.qd.je/facebook-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): Facebook Reels and videos.
+- <img src="assets/platforms/x.svg" alt="X / Twitter logo" width="18" /> [X / Twitter Downloader](https://spnkdl.qd.je/twitter-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): photos and videos.
+- <img src="assets/platforms/twitch.svg" alt="Twitch logo" width="18" /> [Twitch Downloader](https://spnkdl.qd.je/twitch-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): public Twitch clips.
+- <img src="assets/platforms/pinterest.svg" alt="Pinterest logo" width="18" /> [Pinterest Downloader](https://spnkdl.qd.je/pinterest-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): photos and video pins.
+- <img src="assets/platforms/soundcloud.svg" alt="SoundCloud logo" width="18" /> [SoundCloud Downloader](https://spnkdl.qd.je/soundcloud-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): public tracks and audio.
+- <img src="assets/platforms/vimeo.svg" alt="Vimeo logo" width="18" /> [Vimeo Downloader](https://spnkdl.qd.je/vimeo-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): public Vimeo videos.
+- <img src="assets/platforms/dailymotion.svg" alt="Dailymotion logo" width="18" /> [Dailymotion Downloader](https://spnkdl.qd.je/dailymotion-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader): public Dailymotion videos.
 
 Each tool lets you paste a public link, inspect the available quality options, and download without installing an app.
 
@@ -157,7 +157,7 @@ Desktop and Android downloaders do the work on your device, so the people runnin
 SPNKDL shows the real qualities available for a public video, including up to 4K and 8K when YouTube provides those streams, without requiring payment to unlock them. Keeping those high-quality options online is expensive because video downloads use significant server bandwidth and infrastructure. SPNKDL keeps them available for free because the goal is a simple, open tool for everyone, not a paid unlock system. YouTube can still change things or cause temporary errors, and the project keeps working to keep the downloader reliable.
 
 **Do I need to pay or support SPNKDL to unlock qualities?**
-No. Every quality SPNKDL shows is available without donating, creating an account, or paying. Support is never required. If the tool helps you, optional support on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/) is appreciated because it helps cover server, bandwidth, and infrastructure costs so SPNKDL can stay online, free, ad-free, and accessible to everyone. Together, we can keep these tools free for everyone.
+No. Every quality SPNKDL shows is available without donating, creating an account, or paying. Support is never required. If the tool helps you, optional support on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader) is appreciated because it helps cover server, bandwidth, and infrastructure costs so SPNKDL can stay online, free, ad-free, and accessible to everyone. Together, we can keep these tools free for everyone.
 
 **Can I search YouTube directly without pasting a link?**
 Yes. Type a video name into the search box and SPNKDL will show matching YouTube videos. You can also paste a link if you already have one.
@@ -192,9 +192,9 @@ Only download content you own or have permission to use, and follow the terms of
 
 ## Links
 
-- SPNKDL YouTube Downloader: [https://spnkdl.qd.je/youtube-downloader/](https://spnkdl.qd.je/youtube-downloader/)
-- SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/)
-- All Downloaders: [https://spnkdl.qd.je/#downloaders](https://spnkdl.qd.je/#downloaders)
+- SPNKDL YouTube Downloader: [https://spnkdl.qd.je/youtube-downloader/](https://spnkdl.qd.je/youtube-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader)
+- SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader)
+- All Downloaders: [https://spnkdl.qd.je/#downloaders](https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader#downloaders)
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
 - Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
