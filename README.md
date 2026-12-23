@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://spnkdl.qd.je/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fspnkdl.qd.je%2F&amp;style=for-the-badge&amp;label=website&amp;up_message=online&amp;down_message=offline&amp;up_color=2ea44f" alt="SPNKDL website status" /></a>
   <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
   <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko-fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
 </p>
