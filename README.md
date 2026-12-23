@@ -21,7 +21,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Web--based-online-111111?style=for-the-badge" alt="Web-based online tool" />
   <img src="https://img.shields.io/badge/Free-Ad--free-FF6B00?style=for-the-badge" alt="Free and ad-free" />
-  <img src="https://img.shields.io/badge/No%20sign--up-No%20install-111111?style=for-the-badge" alt="No sign-up or install" />
+  <img src="https://img.shields.io/badge/No%20sign--up-No%20account-111111?style=for-the-badge" alt="No sign-up or account" />
+  <img src="https://img.shields.io/badge/No%20install-Browser--based-111111?style=for-the-badge" alt="No install, browser-based tool" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/SPNKDL/youtube-downloader/commits/main/README.md"><img src="https://img.shields.io/github/last-commit/SPNKDL/youtube-downloader?style=for-the-badge&amp;label=docs%20updated&amp;color=111111" alt="SPNKDL YouTube downloader guide last updated" /></a>
+  <a href="https://spnkdl.qd.je/contact/"><img src="https://img.shields.io/badge/Feedback-Welcome-FF6B00?style=for-the-badge" alt="Feedback welcome" /></a>
 </p>
 
 <p align="center">
@@ -37,6 +43,8 @@ The goal is simple: one clean, fast, browser-based place to download public medi
 SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
 
 I originally created SPNKDL for personal use, and I decided to share it publicly in case it helps you too. I built it specifically as a web-based, online tool for people who do not want to install software or run a GitHub repository on their computer, or who do not have a computer and want to use a website directly on their phone or tablet. It is made for people on the go who want to download what they need without ads, installations, or extra software. SPNKDL is free to use and public for everyone. I hope it helps you.
+
+If SPNKDL has helped you, please consider supporting us on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/). Donations are optional and never required. They help cover the server, database, bandwidth, and infrastructure costs that keep SPNKDL online and running. Every contribution helps keep the site free, ad-free, and accessible for everyone, and everyone gets the same access whether they donate or not. Together, we can keep these tools free for everyone. Thank you for using SPNKDL. 🫶
 
 ## Screenshots
 
