@@ -179,4 +179,9 @@ Only download content you own or have permission to use, and follow the terms of
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
 - Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
+## Other SPNKDL GitHub repos
+
+- [SPNKDL Spotify Downloader on GitHub](https://github.com/spnkrn/spotify-downloader)
+- [SPNKDL Songlink on GitHub](https://github.com/spnkrn/songlink)
+
 Built independently. Free, ad-free, and made for the browser.
