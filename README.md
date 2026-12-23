@@ -15,11 +15,11 @@
 <p align="center">
   <a href="https://spnkdl.qd.je/youtube-downloader/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fspnkdl.qd.je%2Fyoutube-downloader%2F&amp;style=for-the-badge&amp;label=website&amp;up_message=online&amp;down_message=offline&amp;up_color=2ea44f" alt="SPNKDL YouTube downloader website status" /></a>
   <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
-  <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko-fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
+  <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko--fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Web-based-online-111111?style=for-the-badge" alt="Web-based online tool" />
+  <img src="https://img.shields.io/badge/Web--based-online-111111?style=for-the-badge" alt="Web-based online tool" />
   <img src="https://img.shields.io/badge/Free-Ad--free-FF6B00?style=for-the-badge" alt="Free and ad-free" />
   <img src="https://img.shields.io/badge/No%20sign--up-No%20install-111111?style=for-the-badge" alt="No sign-up or install" />
 </p>
