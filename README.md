@@ -149,6 +149,24 @@ Each tool lets you paste a public link, inspect the available quality options, a
 **Is SPNKDL free?**
 Yes. There are no ads, no account, and no app installation.
 
+**What is the difference between SPNKDL and just using yt-dlp directly?**
+yt-dlp is a free and powerful open-source tool, and SPNKDL uses yt-dlp as part of the download process. The difference is convenience. With yt-dlp, you normally need to install and update it yourself and run commands from a terminal. SPNKDL gives you a browser-based page where you can search YouTube or paste a link, see the real formats and file sizes, choose MP3 or MP4, and download without installing anything on your computer.
+
+**Is SPNKDL just yt-dlp or another web-based downloader?**
+SPNKDL uses yt-dlp along with additional tooling, but it is more than a bare yt-dlp page. It adds direct YouTube search, format and size preview, automatic video and audio merging, MP3 conversion, metadata tags, and a mobile-friendly interface. Many online downloaders limit qualities, hide options behind a payment, or fill the page with ads and misleading buttons. SPNKDL shows the available qualities without locking them behind a payment or account, and it stays free and ad-free.
+
+**Why is SPNKDL a website instead of a desktop or Android app?**
+The goal is to make downloading hassle-free for everyone. Some people do not want to install software or run a command-line tool, and some do not have a computer at all. With SPNKDL, you can open the YouTube downloader in any modern browser on a phone, tablet, or computer, search or paste a link, and download directly. There is nothing to install, update, or maintain. That makes it useful for people on the go, and for anyone who does not have a PC.
+
+**Why do most open-source downloaders stay desktop-based or Android-based?**
+Desktop and Android downloaders do the work on your device, so the people running them do not pay for server bandwidth for every download. A hosted web downloader is different. Every download uses server bandwidth, processing, and infrastructure, and offering 4K and 8K options for free adds real cost. Running a free online downloader also means keeping up with frequent YouTube changes and errors so links keep working. That is why many projects choose local apps instead of paying for hosting and bandwidth.
+
+**Why can SPNKDL offer 4K and 8K downloads for free?**
+SPNKDL shows the real qualities available for a public video, including up to 4K and 8K when YouTube provides those streams, without requiring payment to unlock them. Keeping those high-quality options online is expensive because video downloads use significant server bandwidth and infrastructure. SPNKDL keeps them available for free because the goal is a simple, open tool for everyone, not a paid unlock system. YouTube can still change things or cause temporary errors, and the project keeps working to keep the downloader reliable.
+
+**Do I need to pay or support SPNKDL to unlock qualities?**
+No. Every quality SPNKDL shows is available without donating, creating an account, or paying. Support is never required. If the tool helps you, optional support on [Ko-fi](https://ko-fi.com/SPNKDL) or through the [Support page](https://spnkdl.qd.je/support/) is appreciated because it helps cover server, bandwidth, and infrastructure costs so SPNKDL can stay online, free, ad-free, and accessible to everyone. Together, we can keep these tools free for everyone.
+
 **Can I search YouTube directly without pasting a link?**
 Yes. Type a video name into the search box and SPNKDL will show matching YouTube videos. You can also paste a link if you already have one.
 
