@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://spnkdl.qd.je/youtube-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader"><img src="https://img.shields.io/website?url=https%3A%2F%2Fspnkdl.qd.je%2Fyoutube-downloader%2F&amp;style=for-the-badge&amp;label=website&amp;up_message=online&amp;down_message=offline&amp;up_color=2ea44f" alt="SPNKDL YouTube downloader website status" /></a>
   <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
-  <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko--fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
+  <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko--fi-Buy%20us%20a%20coffee-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Buy us a coffee on Ko-fi" /></a>
 </p>
 
 <p align="center">
@@ -196,7 +196,7 @@ Only download content you own or have permission to use, and follow the terms of
 - SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader)
 - All Downloaders: [https://spnkdl.qd.je/#downloaders](https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader#downloaders)
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
-- Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
+- Buy us a coffee on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
 ## Other SPNKDL GitHub repos
 
