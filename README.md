@@ -10,7 +10,7 @@ Hi, I'm the developer behind SPNKDL. I built this project independently because 
 
 The goal is simple: one clean, fast, browser-based place to download public media, see the real formats available, and stay in control of quality and output type.
 
-SPNKDL is free to use, has no ads, and does not require an account or installation.
+SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
 
 ## YouTube Downloader features
 
@@ -107,5 +107,6 @@ Only download content you own or have permission to use, and follow the terms of
 - SPNKDL Home: [https://spnkdl.qd.je/](https://spnkdl.qd.je/)
 - All Downloaders: [https://spnkdl.qd.je/#downloaders](https://spnkdl.qd.je/#downloaders)
 - Feedback and contact: [https://spnkdl.qd.je/contact/](https://spnkdl.qd.je/contact/)
+- Support SPNKDL on Ko-fi: [https://ko-fi.com/SPNKDL](https://ko-fi.com/SPNKDL)
 
 Built independently. Free, ad-free, and made for the browser.
