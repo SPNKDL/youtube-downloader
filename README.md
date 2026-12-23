@@ -1,8 +1,31 @@
-# SPNKDL - YouTube to MP3 & MP4 Downloader
+<p align="center">
+  <img src="assets/banner.png" alt="SPNKDL banner" width="100%" />
+</p>
 
-**Free, ad-free, browser-based YouTube converter and downloader. Search YouTube directly or paste a link. Download MP3 up to 320 kbps or MP4 video up to 4K and 8K when the source provides it. No account, no app, nothing to install.**
+<p align="center">
+  <a href="https://spnkdl.qd.je/youtube-downloader/"><img src="assets/logo.png" alt="SPNKDL logo" width="88" /></a>
+</p>
 
-[Try the SPNKDL YouTube Downloader](https://spnkdl.qd.je/youtube-downloader/) | [SPNKDL Home](https://spnkdl.qd.je/) | [All Downloaders](https://spnkdl.qd.je/#downloaders)
+<h1 align="center">SPNKDL - YouTube to MP3 &amp; MP4 Downloader</h1>
+
+<p align="center">
+  <strong>Free, ad-free, browser-based YouTube converter and downloader. Search YouTube directly or paste a link. Download MP3 up to 320 kbps or MP4 video up to 4K and 8K when the source provides it. No account, no app, nothing to install.</strong>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/SPNKDL/goal?g=0"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fspnkdl.qd.je%2Fapi%2Fdonation-goal&amp;query=%24.percentage&amp;label=Ko-fi+goal&amp;suffix=%25&amp;color=ff5e5b&amp;style=for-the-badge&amp;logo=kofi" alt="Live Ko-fi goal progress from the SPNKDL donation API" /></a>
+  <a href="https://ko-fi.com/SPNKDL"><img src="https://img.shields.io/badge/Ko-fi-Support%20SPNKDL-ff5e5b?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Support SPNKDL on Ko-fi" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web-based-online-111111?style=for-the-badge" alt="Web-based online tool" />
+  <img src="https://img.shields.io/badge/Free-Ad--free-FF6B00?style=for-the-badge" alt="Free and ad-free" />
+  <img src="https://img.shields.io/badge/No%20sign--up-No%20install-111111?style=for-the-badge" alt="No sign-up or install" />
+</p>
+
+<p align="center">
+  <a href="https://spnkdl.qd.je/youtube-downloader/"><strong>Try the SPNKDL YouTube Downloader</strong></a> | <a href="https://spnkdl.qd.je/">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/#downloaders">All Downloaders</a>
+</p>
 
 ## About SPNKDL
 
@@ -12,7 +35,66 @@ The goal is simple: one clean, fast, browser-based place to download public medi
 
 SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
 
+## Screenshots
+
+These screenshots show the live SPNKDL YouTube downloader on desktop and mobile, including search, real quality lists, and audio options.
+
+### Desktop and mobile homepage
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/youtube-desktop.png" alt="SPNKDL YouTube downloader homepage on desktop" width="100%" /></td>
+    <td width="30%"><img src="screenshots/youtube-mobile.png" alt="SPNKDL YouTube downloader homepage on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Desktop homepage</td>
+    <td align="center">Mobile homepage</td>
+  </tr>
+</table>
+
+### Search YouTube directly
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/youtube-search.png" alt="Searching YouTube inside SPNKDL on desktop" width="100%" /></td>
+    <td width="30%"><img src="screenshots/youtube-mobile-search.png" alt="Searching YouTube inside SPNKDL on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">YouTube search results on desktop</td>
+    <td align="center">YouTube search results on mobile</td>
+  </tr>
+</table>
+
+### Video qualities and download options
+
+<table>
+  <tr>
+    <td width="70%"><img src="screenshots/youtube-qualities.png" alt="Real YouTube video qualities from 144p up to 4320p with file sizes" width="100%" /></td>
+    <td width="30%"><img src="screenshots/youtube-mobile-qualities.png" alt="YouTube download qualities on mobile" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Real video qualities with file sizes on desktop</td>
+    <td align="center">Quality options on mobile</td>
+  </tr>
+</table>
+
+### MP3 and audio-only options
+
+<p align="center">
+  <img src="screenshots/youtube-mp3-options.png" alt="SPNKDL YouTube audio options including MP3 64 to 320 kbps and original audio formats" width="100%" />
+</p>
+
+Choose MP3 from 64 to 320 kbps or an available original audio format. The list shows file sizes before you start the download.
+
 ## YouTube Downloader features
+
+<p>
+  <img src="assets/platforms/youtube.svg" alt="YouTube" height="24" />&nbsp;
+  <img src="assets/platforms/youtube-music.svg" alt="YouTube Music" height="24" />&nbsp;
+  <img src="assets/platforms/tiktok.svg" alt="TikTok" height="24" />&nbsp;
+  <img src="assets/platforms/instagram.svg" alt="Instagram" height="24" />&nbsp;
+  <img src="assets/platforms/soundcloud.svg" alt="SoundCloud" height="24" />
+</p>
 
 - **YouTube to MP3 converter:** choose an MP3 bitrate from 64 to 320 kbps, capped at the available source audio quality.
 - **YouTube to MP4 downloader:** save public videos in HD, Full HD, 2K, 4K, and 8K when YouTube provides those streams.
@@ -29,37 +111,23 @@ SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with n
 ## How to use the YouTube downloader
 
 1. Open [https://spnkdl.qd.je/youtube-downloader/](https://spnkdl.qd.je/youtube-downloader/).
-2. Search YouTube directly or paste a public YouTube or Shorts link.
-3. Press Check link and wait for the available formats and file sizes to load.
-4. Choose video with audio, audio only, or an MP3 bitrate.
-5. Download the prepared file.
-
-## How SPNKDL compares with typical online YouTube downloaders
-
-Many online YouTube converters are single-purpose or ad-heavy. Features vary by service, and independent services such as CnvMP3 and other popular converters have their own tools and terms. Here is how SPNKDL approaches the same job:
-
-| Feature | Typical online YouTube converter | SPNKDL |
-|---|---|---|
-| Direct search inside the downloader | Often not available | Yes |
-| Highest video quality | Varies, sometimes limited | Up to 4K and 8K when the source provides it |
-| MP3 bitrate choice | Often one fixed option | Selectable bitrates up to 320 kbps, capped at source quality |
-| Separate video and audio streams | Often needs manual merging or extra tools | Merged automatically |
-| Audio-only option | Sometimes available | Yes |
-| Format, codec, and file size preview | Often hidden | Shown before download |
-| Ads, accounts, or app installs | Common on other sites | No ads, no account, no install |
-| Other platforms | Usually separate websites | Same site also supports social media downloaders |
+2. Type a song or video name into the search box, or paste a public YouTube or Shorts link. The search results appear right under the input.
+3. Select a search result with **Use**, or press **Check link** after pasting a URL.
+4. Review the real formats shown under **Download options**. The list only includes qualities that actually exist for that video, including up to 4K or 8K when available.
+5. Choose a video with audio, an audio-only option, or an MP3 bitrate from 64 to 320 kbps.
+6. Press **Download** and save the prepared file.
 
 ## More SPNKDL downloaders
 
 The same SPNKDL website also includes browser-based downloaders for public links from:
 
-- [TikTok](https://spnkdl.qd.je/tiktok-downloader/): videos, photo carousels, and available audio options.
-- [Instagram](https://spnkdl.qd.je/instagram-downloader/): Reels, videos, photos, and carousel posts.
+- <img src="assets/platforms/tiktok.svg" alt="TikTok logo" width="18" /> [TikTok](https://spnkdl.qd.je/tiktok-downloader/): videos, photo carousels, and available audio options.
+- <img src="assets/platforms/instagram.svg" alt="Instagram logo" width="18" /> [Instagram](https://spnkdl.qd.je/instagram-downloader/): Reels, videos, photos, and carousel posts.
 - [Facebook](https://spnkdl.qd.je/facebook-downloader/): Facebook Reels and videos.
 - [X / Twitter](https://spnkdl.qd.je/twitter-downloader/): photos and videos.
 - [Twitch](https://spnkdl.qd.je/twitch-downloader/): public Twitch clips.
 - [Pinterest](https://spnkdl.qd.je/pinterest-downloader/): photos and video pins.
-- [SoundCloud](https://spnkdl.qd.je/soundcloud-downloader/): public tracks and audio.
+- <img src="assets/platforms/soundcloud.svg" alt="SoundCloud logo" width="18" /> [SoundCloud](https://spnkdl.qd.je/soundcloud-downloader/): public tracks and audio.
 - [Vimeo](https://spnkdl.qd.je/vimeo-downloader/): public Vimeo videos.
 - [Dailymotion](https://spnkdl.qd.je/dailymotion-downloader/): public Dailymotion videos.
 
