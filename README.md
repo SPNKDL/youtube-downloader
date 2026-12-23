@@ -35,9 +35,11 @@ The goal is simple: one clean, fast, browser-based place to download public medi
 
 SPNKDL is a web-based, browser-based online tool. It is free and ad-free, with no sign-up, no account, and nothing to install.
 
+I originally created SPNKDL for personal use, and I decided to share it publicly in case it helps you too. I built it specifically as a web-based, online tool for people who do not want to install software or run a GitHub repository on their computer, or who do not have a computer and want to use a website directly on their phone or tablet. It is made for people on the go who want to download what they need without ads, installations, or extra software. SPNKDL is free to use and public for everyone. I hope it helps you.
+
 ## Screenshots
 
-These screenshots show the live SPNKDL YouTube downloader on desktop and mobile, including search, real quality lists, and audio options.
+These screenshots show the live SPNKDL YouTube downloader on desktop and mobile, including search, real quality lists, and audio options. Mobile screenshots use an iPhone 18 Pro Max screen size.
 
 ### Desktop and mobile homepage
 
