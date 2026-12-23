@@ -181,7 +181,7 @@ Only download content you own or have permission to use, and follow the terms of
 
 ## Other SPNKDL GitHub repos
 
-- [SPNKDL Spotify Downloader on GitHub](https://github.com/spnkrn/spotify-downloader)
-- [SPNKDL Songlink on GitHub](https://github.com/spnkrn/songlink)
+- [SPNKDL Spotify Downloader on GitHub](https://github.com/SPNKDL/spotify-downloader)
+- [SPNKDL Songlink on GitHub](https://github.com/SPNKDL/songlink)
 
 Built independently. Free, ad-free, and made for the browser.
