@@ -99,14 +99,6 @@ Choose MP3 from 64 to 320 kbps or an available original audio format. The list s
 
 ## YouTube Downloader features
 
-<p>
-  <img src="assets/platforms/youtube.svg" alt="YouTube" height="24" />&nbsp;
-  <img src="assets/platforms/youtube-music.svg" alt="YouTube Music" height="24" />&nbsp;
-  <img src="assets/platforms/tiktok.svg" alt="TikTok" height="24" />&nbsp;
-  <img src="assets/platforms/instagram.svg" alt="Instagram" height="24" />&nbsp;
-  <img src="assets/platforms/soundcloud.svg" alt="SoundCloud" height="24" />
-</p>
-
 - **YouTube to MP3 converter:** choose an MP3 bitrate from 64 to 320 kbps, capped at the available source audio quality.
 - **YouTube to MP4 downloader:** save public videos in HD, Full HD, 2K, 4K, and 8K when YouTube provides those streams.
 - **Direct YouTube search:** search for a video inside the page instead of switching tabs or pasting a link first.
