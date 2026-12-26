@@ -34,6 +34,12 @@
   <a href="https://spnkdl.qd.je/youtube-downloader/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader"><strong>Try the SPNKDL YouTube Downloader</strong></a> | <a href="https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader">SPNKDL Home</a> | <a href="https://spnkdl.qd.je/?utm_source=github&utm_medium=repo&utm_campaign=youtube_downloader#downloaders">All Downloaders</a>
 </p>
 
+## Showcase
+
+<a href="assets/spnkdl-showcase.mp4"><img src="assets/spnkdl-showcase-poster.png" alt="Watch the SPNKDL 30-second showcase video" width="100%" /></a>
+
+▶️ **[Watch the 30-second showcase video](assets/spnkdl-showcase.mp4)** — Watch the YouTube Downloader in action alongside Spotify Downloader and Songlink in one 30-second tour.
+
 ## About SPNKDL
 
 Hi, I'm the developer behind SPNKDL. I built this project independently because I was tired of online downloaders filled with ads, popups, misleading buttons, and unclear quality options.
