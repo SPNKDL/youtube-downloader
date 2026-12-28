@@ -36,9 +36,7 @@
 
 ## Showcase
 
-### SPNKDL demo — YouTube, all-in-one & platform downloaders
-
-<img src="assets/spnkdl-full-demo-poster.png" alt="SPNKDL YouTube downloader and media downloader demo" width="100%" />
+### SPNKDL demo
 
 https://github.com/user-attachments/assets/77b65471-fd0a-48c0-9470-72f24a8a537d
 
